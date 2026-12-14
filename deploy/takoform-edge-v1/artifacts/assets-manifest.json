@@ -1,0 +1,226 @@
+{
+  "files": [
+    {
+      "path": "assets/Range-CZNrBk8u.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/Range-CZNrBk8u.js",
+      "sha256": "11cfe207994dea0ab68aa6d5e085c83ada0c7eb4fe24b6c404e5698faae5ecdd",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/SchemaReference-CEV-er0L.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/SchemaReference-CEV-er0L.js",
+      "sha256": "b7c6c760558952e37dab07015e1ab5d6c8ca9b20d74c2bcffca6e7286eadb10e",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/brace-fold-BpTLMyNI.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/brace-fold-BpTLMyNI.js",
+      "sha256": "4bdd71571ec1e43ff3216763c29a6e026e035fb420f60fb9dd3c0c4012ad17e9",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/closebrackets-DY5LHybE.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/closebrackets-DY5LHybE.js",
+      "sha256": "803b6053620d059ebd496cc2d6edfdb9e53de2165cd34eaa4fea81c0f9802fca",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/codemirror-BHVpRJhx.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/codemirror-BHVpRJhx.js",
+      "sha256": "4b34c85a7df0b3cbde3083f0e0307f0363be21e57314c92223f8f8ad3c54ae5d",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/codemirror-z3ZuYs30.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/codemirror-z3ZuYs30.js",
+      "sha256": "93335d193db38b5887c3cf79990192480c9aca648cdba0fdd16e60af2d78a0b7",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/comment-4a0NaHmI.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/comment-4a0NaHmI.js",
+      "sha256": "035913099d85fc8f7875f3d21d846c3818ef050cf289d6c68a3073875d74f3e0",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/dialog-B41-gQk4.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/dialog-B41-gQk4.js",
+      "sha256": "7821baea7f5558d567d2f6f99574cb2b6252d420919c948eaa7f40cb552de467",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/dialog-Br8iZiZu.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/dialog-Br8iZiZu.js",
+      "sha256": "c51ea22b8bcfe866f4167567992eba272f124bf33d3952732d37d661c83837fd",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/foldgutter-C-Z1ZtC-.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/foldgutter-C-Z1ZtC-.js",
+      "sha256": "d0cf854dbc85f783b73e51380947b72cb374a91ce583114dcdb0f52a340a1bf8",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/forEachState-C8esYVuF.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/forEachState-C8esYVuF.js",
+      "sha256": "8f9412e01f3c81781fef121db2fe25e25c7d012094138fdbad18c908b165aed3",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/hint-CblltX_7.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/hint-CblltX_7.js",
+      "sha256": "1a89d444303427522e07025ab9985cd8325e08c0424aef8ce94c246f4486cd09",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/hint-DdRbj6FT.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/hint-DdRbj6FT.js",
+      "sha256": "918e9c19a8e888f4783deced538ff3d115c3602afeb0fc76cd1eb0aff7a46825",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/icon-HMgLmqob.svg",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/icon-HMgLmqob.svg",
+      "sha256": "f6ac8b2f74cbddbe6939021982946880270c780a5aeae5a100cc6399c49c7cab",
+      "mediaType": "image/svg+xml"
+    },
+    {
+      "path": "assets/index-C-YyS1yl.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/index-C-YyS1yl.js",
+      "sha256": "9b06ef06d04365d5ea6bf9ec162326cd92f4020fdc69daa54960aab6ac5f1417",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/index-C8aoXY9V.css",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/index-C8aoXY9V.css",
+      "sha256": "dfa7080a40f33a18d054f2e66b3c171b035e5f7d36b7835f1c7644dbb21236af",
+      "mediaType": "text/css"
+    },
+    {
+      "path": "assets/info-0D9Y_YiJ.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/info-0D9Y_YiJ.js",
+      "sha256": "8c40a7055ee61cec75e5d893d9a93127c3106faac832391aa6fabc3a1fa052bb",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/info-addon-Do7iipLL.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/info-addon-Do7iipLL.js",
+      "sha256": "b20a8df8fb956d2c4f39e084872409ccd32a471c2dc42e8f3e0b1bf9431783ee",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/javascript-BZ0LHnNG.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/javascript-BZ0LHnNG.js",
+      "sha256": "7a7217994324931a8c47b4b309bcd7e5b7441cc0b0e1bc73de915f5933a3aaea",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/jump-C7vLHnKb.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/jump-C7vLHnKb.js",
+      "sha256": "648baad112162104828be118c42e94ebe7c599512cc403eac364aaf7283f3840",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/jump-to-line-B9j_pUkB.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/jump-to-line-B9j_pUkB.js",
+      "sha256": "1d02d19f98a98cb9870cd05748d2d7efa44578a66ead3572f3f3972d97ff6cd6",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/lint-D2K30vVa.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/lint-D2K30vVa.js",
+      "sha256": "8673b36a05a17266b7c201b1dfbf8695babf7cd2cd25d9aff950b7a277f10c3e",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/lint-DfBE4QBH.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/lint-DfBE4QBH.js",
+      "sha256": "8f104ca0312e87954287ae2fca43c35e28ea7ed6382723dca645f0f5c38ee23f",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/lint-_cKbMT3h.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/lint-_cKbMT3h.js",
+      "sha256": "98ec0fed5c278a8b33a6634b3435349716947471eeba0b2736ad957e2db42862",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/matchbrackets-DLJ9hAf7.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/matchbrackets-DLJ9hAf7.js",
+      "sha256": "48cb77114eb6ee6b3dce26494d1e5b98f618da6c118f8bc4084fd8f5754203cf",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/matchbrackets-DQhmq2FY.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/matchbrackets-DQhmq2FY.js",
+      "sha256": "0c500fd30b2b3e97331e0ae0fd93b059e4f778c24181cca9c98a899e56098957",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/mode-BrGOQuP4.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/mode-BrGOQuP4.js",
+      "sha256": "14dffe463812a4d01bf1ee73d2326a831a365a5fe63a5130aad2745eb546adcc",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/mode-Sh-dMl2q.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/mode-Sh-dMl2q.js",
+      "sha256": "8091be5fd06afaac3d4c81ec5c55f842a386e79500c443860389d2f7d2a6a226",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/mode-indent-Dvf_-b54.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/mode-indent-Dvf_-b54.js",
+      "sha256": "43e03580c9104b7478d85bac34984fdafaa01c6ae4f303e8039ab15e5f3b4dec",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/mode-uN7EpkeU.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/mode-uN7EpkeU.js",
+      "sha256": "501481f8e237ae982980f136f364a44f4ea1aef57770e223bdea5f8fdd9eb802",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/search-xoPfmzcK.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/search-xoPfmzcK.js",
+      "sha256": "f4226fcdd0bb334d2c28d6909416bdf1ada2ee039a0a157baeb3ecb792a884a7",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/searchcursor-CO0mQPUU.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/searchcursor-CO0mQPUU.js",
+      "sha256": "421269133604d226dacd2a5849d6695b7a6f504ac192d679cd4f03ea3a170d6b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/searchcursor-db3svH0E.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/searchcursor-db3svH0E.js",
+      "sha256": "ac0baf5a1b18e1ba19596976a9cc33f02310d73e222d7e9c5eee0e2204edf025",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/show-hint-BnGtH4Cb.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/show-hint-BnGtH4Cb.js",
+      "sha256": "0c8679d2362cb95f382f5c0e5f25d69153fbda27e057f893392328d986113358",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/sublime-DHbzzXJE.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/assets/sublime-DHbzzXJE.js",
+      "sha256": "fd7fe7b012dd49af60ca90ef6906417f63bcec2258c46abbf0eb8e0389023426",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "icon.svg",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/icon.svg",
+      "sha256": "f6ac8b2f74cbddbe6939021982946880270c780a5aeae5a100cc6399c49c7cab",
+      "mediaType": "image/svg+xml"
+    },
+    {
+      "path": "index.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/graphiql/1fd92d9bdf7cc6e170a3f4685bc49b06e78cd294/deploy/takoform-edge-v1/artifacts/assets/index.html",
+      "sha256": "9ed813260ad39bab9d57658cebbddeed96a1c4524f83ca52035531d7d5e17f0f",
+      "mediaType": "text/html"
+    }
+  ]
+}
