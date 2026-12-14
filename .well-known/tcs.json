@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "graphiql",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "developer",
+  "tags": [
+    "developer",
+    "graphql",
+    "api",
+    "ide",
+    "query"
+  ],
+  "suggestedName": "graphiql",
+  "name": {
+    "ja": "GraphiQL",
+    "en": "GraphiQL"
+  },
+  "description": {
+    "ja": "GraphQL クエリの補完・実行、変数・カスタムヘッダー設定、ドキュメントエクスプローラーを備えたオープンソースの GraphQL IDE です。オフライン練習用スキーマと任意の外部エンドポイント接続に対応します。",
+    "en": "The official open-source GraphQL IDE with query autocomplete, variables and HTTP headers editors, schema documentation explorer, built-in offline demo schema, and configurable live endpoint URL."
+  },
+  "badge": {
+    "ja": "すぐ使える",
+    "en": "Ready"
+  },
+  "iconUrl": "icon.svg"
+}

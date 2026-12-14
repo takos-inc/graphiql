@@ -1,0 +1,2 @@
+assets/** -text -filter
+assets-manifest.json -text -filter

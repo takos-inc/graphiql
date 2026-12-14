@@ -1,0 +1,23 @@
+{
+  "name": "graphiql-ide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-contained GraphQL IDE powered by graphql/graphiql with configurable endpoint URL, custom headers, schema explorer, and offline demo schema.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "graphql": "16.10.0",
+    "graphiql": "3.9.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "vite": "6.3.5"
+  }
+}
