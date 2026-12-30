@@ -42,12 +42,14 @@ function App() {
   };
 
   const switchToSandbox = () => {
+    if (mode === "sandbox") return;
     setMode("sandbox");
     persist({ mode: "sandbox", url: activeUrl, includeCredentials });
     setSessionKey((k) => k + 1);
   };
 
   const switchToRemote = () => {
+    if (mode === "remote") return;
     setMode("remote");
     persist({ mode: "remote", url: activeUrl, includeCredentials });
     setSessionKey((k) => k + 1);
@@ -113,11 +115,12 @@ function App() {
           <span>GraphiQL</span>
         </div>
 
-        <div className="mode-switch" role="tablist" aria-label="Target mode">
+        <div className="mode-switch" role="group" aria-label="Target mode">
           <button
             id="btn-mode-sandbox"
             type="button"
             className={mode === "sandbox" ? "active" : ""}
+            aria-pressed={mode === "sandbox"}
             onClick={switchToSandbox}
           >
             Offline Sandbox
@@ -126,43 +129,41 @@ function App() {
             id="btn-mode-remote"
             type="button"
             className={mode === "remote" ? "active" : ""}
+            aria-pressed={mode === "remote"}
             onClick={switchToRemote}
           >
             Remote Endpoint
           </button>
         </div>
 
-        <form className="endpoint-form" onSubmit={handleConnect}>
-          <input
-            id="endpoint-url"
-            className="url-input"
-            type="url"
-            placeholder="https://api.example.com/graphql"
-            value={urlInput}
-            onChange={(e) => setUrlInput(e.target.value)}
-            disabled={mode === "sandbox"}
-            aria-label="GraphQL endpoint URL"
-          />
-          {mode === "remote" && (
-            <>
-              <label style={{ display: "inline-flex", alignItems: "center", gap: 5, fontSize: 12, color: "#9ca3af" }}>
-                <input
-                  type="checkbox"
-                  checked={includeCredentials}
-                  onChange={(e) => {
-                    const next = e.target.checked;
-                    setIncludeCredentials(next);
-                    persist({ mode, url: activeUrl, includeCredentials: next });
-                  }}
-                />
-                Cookies
-              </label>
-              <button id="btn-connect" className="bar-btn primary" type="submit">
-                Connect
-              </button>
-            </>
-          )}
-        </form>
+        {mode === "remote" && (
+          <form className="endpoint-form" onSubmit={handleConnect}>
+            <input
+              id="endpoint-url"
+              className="url-input"
+              type="url"
+              placeholder="https://api.example.com/graphql"
+              value={urlInput}
+              onChange={(e) => setUrlInput(e.target.value)}
+              aria-label="GraphQL endpoint URL"
+            />
+            <label style={{ display: "inline-flex", alignItems: "center", gap: 5, fontSize: 12, color: "#9ca3af" }}>
+              <input
+                type="checkbox"
+                checked={includeCredentials}
+                onChange={(e) => {
+                  const next = e.target.checked;
+                  setIncludeCredentials(next);
+                  persist({ mode, url: activeUrl, includeCredentials: next });
+                }}
+              />
+              Cookies
+            </label>
+            <button id="btn-connect" className="bar-btn primary" type="submit">
+              Connect
+            </button>
+          </form>
+        )}
 
         <span id="connection-status" className={`status-pill ${mode === "remote" ? "remote" : ""}`}>
           {mode === "sandbox"
