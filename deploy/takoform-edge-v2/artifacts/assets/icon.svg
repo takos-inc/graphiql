@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#2a0f3a"/>
+    </linearGradient>
+    <linearGradient id="gql" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#e10098"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#bg)"/>
+  <rect x="12" y="12" width="232" height="232" rx="48" fill="none" stroke="#831843" stroke-width="4"/>
+  <!-- Outer hexagon -->
+  <polygon points="128,44 201,86 201,170 128,212 55,170 55,86" fill="none" stroke="url(#gql)" stroke-width="8" stroke-linejoin="round"/>
+  <!-- Inner triangle -->
+  <polygon points="128,44 201,170 55,170" fill="none" stroke="#f472b6" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Vertex nodes -->
+  <circle cx="128" cy="44" r="14" fill="#e10098" stroke="#fbcfe8" stroke-width="4"/>
+  <circle cx="201" cy="86" r="14" fill="#e10098" stroke="#fbcfe8" stroke-width="4"/>
+  <circle cx="201" cy="170" r="14" fill="#e10098" stroke="#fbcfe8" stroke-width="4"/>
+  <circle cx="128" cy="212" r="14" fill="#e10098" stroke="#fbcfe8" stroke-width="4"/>
+  <circle cx="55" cy="170" r="14" fill="#e10098" stroke="#fbcfe8" stroke-width="4"/>
+  <circle cx="55" cy="86" r="14" fill="#e10098" stroke="#fbcfe8" stroke-width="4"/>
+  <!-- Center play chevron -->
+  <polygon points="118,118 144,134 118,150" fill="#fdf2f8"/>
+</svg>

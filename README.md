@@ -11,12 +11,15 @@ A self-contained interactive GraphQL IDE powered by [graphql/graphiql](https://g
 
 ## Build & Deployment
 
-This repository packages a zero-script static-only `StaticAssetBundle/1.0.0` OpenTofu module at `deploy/takoform-edge-v1/` for Takosumi / Takoserver Edge.
+The Store uses `deploy/takoform-edge-v2/` to serve the static site. The earlier `deploy/takoform-edge-v1/` module keeps its original assets.
 
 ```bash
-npm install
+npm ci
+npm test
 npm run build
 ```
+
+When refreshing the bundle, stage the contents of `dist/` and the license notice. Generate the manifest from the immutable asset commit, then pin its URL and SHA-256 from a separate manifest commit. Check that changing a named query to an anonymous one works in the offline sandbox. If a document has multiple operations, verify that the selected one still runs.
 
 ## Upstream Attribution & Licenses
 

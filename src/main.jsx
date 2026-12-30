@@ -3,6 +3,7 @@ import { createRoot } from "react-dom/client";
 import { GraphiQL } from "graphiql";
 import "graphiql/style.css";
 import "./styles.css";
+import { normalizeOperationName } from "./operationName.js";
 import {
   DEFAULT_DEMO_QUERY,
   DEFAULT_DEMO_VARIABLES,
@@ -64,7 +65,8 @@ function App() {
 
   const fetcher = useMemo(() => {
     if (mode === "sandbox") {
-      return async (graphQLParams) => executeOfflineDemo(graphQLParams);
+      return async (graphQLParams) =>
+        executeOfflineDemo(normalizeOperationName(graphQLParams));
     }
     return async (graphQLParams, opts) => {
       if (!activeUrl) {
@@ -85,7 +87,7 @@ function App() {
       const response = await fetch(activeUrl, {
         method: "POST",
         headers,
-        body: JSON.stringify(graphQLParams),
+        body: JSON.stringify(normalizeOperationName(graphQLParams)),
         credentials: includeCredentials ? "include" : "omit",
       });
       const text = await response.text();
